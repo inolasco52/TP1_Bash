@@ -1,0 +1,15 @@
+123456 Maria Gomez mgomez@fi.uba.ar 6
+112233 Diego Perez dperez@fi.uba.ar 7
+998877 Ana Torres atorres@fi.uba.ar 8
+887766 Luis Ramirez lramirez@fi.uba.ar 5
+776655 Sofia Castro scastro@fi.uba.ar 9
+665544 Martin Ruiz mruiz@fi.uba.ar 4
+554433 Valentina Silva vsilva@fi.uba.ar 10
+443322 Nicolas Herrera nherrera@fi.uba.ar 6
+332211 Camila Diaz cdiaz@fi.uba.ar 7
+221100 Tomas Romero tromero@fi.uba.ar 8
+210987 Paula Acosta pacosta@fi.uba.ar 3
+209876 Bruno Molina bmolina@fi.uba.ar 9
+208765 Daniela Vega dvega@fi.uba.ar 6
+207654 Ignacio Rojas irojas@fi.uba.ar 7
+206543 Florencia Cruz fcruz@fi.uba.ar 8
